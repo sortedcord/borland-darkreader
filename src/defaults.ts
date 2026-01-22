@@ -10,8 +10,8 @@ declare const __PLUS__: boolean;
 
 export const DEFAULT_COLORS = {
     darkScheme: {
-        background: '#181a1b',
-        text: '#e8e6e3',
+        background: '#0000a4',
+        text: '#ffff4e',
     },
     lightScheme: {
         background: '#dcdad7',
